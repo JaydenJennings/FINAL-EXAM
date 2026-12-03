@@ -5,7 +5,7 @@ body {
      font-family:'Segoe Ui';
     /* Center the game on the page */
     margin: 0 auto;
-    max-width: 800px;
+    max-width: 700px;
 }
 
 header {
@@ -22,7 +22,9 @@ header {
     width: 100%;
      /* Round the corners */
     border-radius: 15px;
-    
+    font-weight: bold;
+    font-size: 20px;
+    box-shadow: 0 10px 10px #9AD1D4;
 
 }
    
@@ -30,11 +32,14 @@ header {
 
 .pet-screen {
     /* Add a background color */
-    background-color: #2EC4B6; 
+    background-color: #9AD1D4; 
     /* Add padding */
     padding: 20px;
     /* Center the content */
     text-align: center;
+    border-radius: 15px;
+   
+    
 }
 
 #petFace {
@@ -42,11 +47,17 @@ header {
     font-size:25px;
     /* Add spacing */
     margin: 10px 0;
+    
 }
 
 .stats {
     /* Add spacing */
     margin: 15px 0;
+    font-weight: bold;
+    font-size: 18px;
+    font-family:'Segoe Ui';
+   
+   
 }
 
 .buttons {
@@ -58,18 +69,23 @@ header {
 }
 
 button {
+    font-size: 16px;
+    font-weight:bold;
+    font-family:'Segoe Ui';
     /* Add padding */
     padding: 10px 20px;
     /* Remove or style the border */
     border: none;
     /* Round the corners */
-    border-radius: 15px;
+    border-radius: 12px;
     /* Change the cursor */
     cursor:pointer;
+    box-shadow: 0 4px 20px #20063B;
+    transition: background-color 0.3s ease;
 }
 
 button:hover {
     /* Change the button appearance on hover */
     background-color: #B5F8FE;
-    transition: background-color 0.3s ease;
+   
 }
