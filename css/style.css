@@ -24,7 +24,7 @@ header {
     border-radius: 15px;
     font-weight: bold;
     font-size: 20px;
-    box-shadow: 0 10px 10px #9AD1D4;
+    box-shadow: 5px 5px 20px #1D201F;
 
 }
    
@@ -80,7 +80,7 @@ button {
     border-radius: 12px;
     /* Change the cursor */
     cursor:pointer;
-    box-shadow: 0 4px 20px #20063B;
+    box-shadow: 5px 5px 20px #20063B;
     transition: background-color 0.3s ease;
 }
 
